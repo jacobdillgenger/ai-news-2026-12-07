@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **221** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **224** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:10 | 3 | [2026-12-07_2010.md](2026-12-07_2010.md) | Why your AI's 'bedside manner' might not matter as much as you think |
 | 19:51 | 5 | [2026-12-07_1951.md](2026-12-07_1951.md) | OpenAI Commits to Interoperable Context Standards for AI Agents |
 | 19:31 | 4 | [2026-12-07_1931.md](2026-12-07_1931.md) | Nvidia, Microsoft, and OpenAI team up to connect AI agents |
 | 19:09 | 13 | [2026-12-07_1909.md](2026-12-07_1909.md) | Tool can detect AI-hallucinated legal citations |
