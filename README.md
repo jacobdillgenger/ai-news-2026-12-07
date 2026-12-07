@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **20** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **21** digests · **59** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:07 | 8 | [2026-12-07_1107.md](2026-12-07_1107.md) | OpenAI’s Mysterious Physical Product Is Reportedly Dots-Based |
 | 10:40 | 5 | [2026-12-07_1040.md](2026-12-07_1040.md) | US intelligence wants new limits on AI research that could one day help crack the interne… |
 | 10:21 | 7 | [2026-12-07_1021.md](2026-12-07_1021.md) | US-Geheimdienst will KI-Forschung an Verschlüsselungstechnik einschränken |
 | 10:00 | 3 | [2026-12-07_1000.md](2026-12-07_1000.md) | HCLTech Explores $500 Million AI and Deeptech Investment Fund: Report |
