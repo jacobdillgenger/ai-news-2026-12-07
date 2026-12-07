@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **7** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **8** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:52 | 1 | [2026-12-07_0552.md](2026-12-07_0552.md) | Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026 |
 | 04:21 | 1 | [2026-12-07_0421.md](2026-12-07_0421.md) | French out, AI in? What to teach kids in 2026 – podcast |
 | 03:35 | 1 | [2026-12-07_0335.md](2026-12-07_0335.md) | Politischer Diskurs: KI setzt Politik unter Druck |
 | 02:53 | 1 | [2026-12-07_0253.md](2026-12-07_0253.md) | NSA weighing restrictions on AI-powered cryptography work |
