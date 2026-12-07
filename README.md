@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **176** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **181** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:52 | 5 | [2026-12-07_1752.md](2026-12-07_1752.md) | Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth |
 | 17:31 | 4 | [2026-12-07_1731.md](2026-12-07_1731.md) | Muse startet in Deutschland: Das taugt Metas neuer »persönlicher KI-Agent« |
 | 17:13 | 9 | [2026-12-07_1713.md](2026-12-07_1713.md) | Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety ru… |
 | 16:48 | 7 | [2026-12-07_1648.md](2026-12-07_1648.md) | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT… |
