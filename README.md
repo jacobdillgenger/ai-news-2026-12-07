@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **28** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:41 | 2 | [2026-12-07_0841.md](2026-12-07_0841.md) | Bitcoin nahe Dreijahrestief leicht erholt |
 | 08:18 | 4 | [2026-12-07_0818.md](2026-12-07_0818.md) | Kairos Materials Raises Nearly $100M Pre-Series A for AI Materials R&D |
 | 07:51 | 3 | [2026-12-07_0751.md](2026-12-07_0751.md) | Sam Altman Expects US Government to Direct AI Cryptography Research |
 | 07:29 | 1 | [2026-12-07_0729.md](2026-12-07_0729.md) | KI und Kryptografie: OpenAI und Anthropic äußern sich – nebulös |
