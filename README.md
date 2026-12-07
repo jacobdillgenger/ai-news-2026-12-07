@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **123** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **128** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:59 | 5 | [2026-12-07_1459.md](2026-12-07_1459.md) | Human babies are better than AI at learning language |
 | 14:42 | 6 | [2026-12-07_1442.md](2026-12-07_1442.md) | We Wanted Technology to Know Us Better, We Didn’t Think About How Much. |
 | 14:13 | 10 | [2026-12-07_1413.md](2026-12-07_1413.md) | Erste Beta zu Android 18: Was sie bringt und warum du sie nicht installieren solltest |
 | 13:51 | 9 | [2026-12-07_1351.md](2026-12-07_1351.md) | Zusammenlegung gescheitert: Warum Tesla und SpaceX vorerst nicht fusionieren werden |
