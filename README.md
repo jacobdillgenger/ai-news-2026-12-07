@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **230** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **232** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:10 | 2 | [2026-12-07_2110.md](2026-12-07_2110.md) | OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private |
 | 20:53 | 4 | [2026-12-07_2053.md](2026-12-07_2053.md) | It Turns Out AI Data Centers Are Killing Hundreds of People Per Year |
 | 20:27 | 2 | [2026-12-07_2027.md](2026-12-07_2027.md) | Демократы в Конгрессе США начали проверку дата-центров Илона Маска и их соглашений с чино… |
 | 20:10 | 3 | [2026-12-07_2010.md](2026-12-07_2010.md) | Why your AI's 'bedside manner' might not matter as much as you think |
