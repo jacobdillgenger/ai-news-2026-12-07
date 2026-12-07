@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **181** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **194** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:18 | 13 | [2026-12-07_1818.md](2026-12-07_1818.md) | Meta’s Muse AI agent launches across the EU, two weeks after the UK |
 | 17:52 | 5 | [2026-12-07_1752.md](2026-12-07_1752.md) | Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth |
 | 17:31 | 4 | [2026-12-07_1731.md](2026-12-07_1731.md) | Muse startet in Deutschland: Das taugt Metas neuer »persönlicher KI-Agent« |
 | 17:13 | 9 | [2026-12-07_1713.md](2026-12-07_1713.md) | Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety ru… |
