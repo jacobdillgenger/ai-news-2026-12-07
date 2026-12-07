@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:39 | 2 | [2026-12-07_0639.md](2026-12-07_0639.md) | Крупнейший в мире суперкомпьютер Colossus 2 получит ещё 420 000 Nvidia GB300 за месяц |
 | 06:11 | 1 | [2026-12-07_0611.md](2026-12-07_0611.md) | Илон Маск объявил о начале эпохи сингулярности: миллиарды роботов и всеобщий доход уже че… |
 | 05:52 | 1 | [2026-12-07_0552.md](2026-12-07_0552.md) | Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026 |
 | 04:21 | 1 | [2026-12-07_0421.md](2026-12-07_0421.md) | French out, AI in? What to teach kids in 2026 – podcast |
