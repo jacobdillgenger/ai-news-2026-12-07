@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **11** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **12** digests · **21** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:29 | 1 | [2026-12-07_0729.md](2026-12-07_0729.md) | KI und Kryptografie: OpenAI und Anthropic äußern sich – nebulös |
 | 07:05 | 5 | [2026-12-07_0705.md](2026-12-07_0705.md) | AI-generated music left unlabelled on major streaming platforms, industry report finds |
 | 06:39 | 2 | [2026-12-07_0639.md](2026-12-07_0639.md) | Крупнейший в мире суперкомпьютер Colossus 2 получит ещё 420 000 Nvidia GB300 за месяц |
 | 06:11 | 1 | [2026-12-07_0611.md](2026-12-07_0611.md) | Илон Маск объявил о начале эпохи сингулярности: миллиарды роботов и всеобщий доход уже че… |
