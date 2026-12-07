@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **216** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **221** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:51 | 5 | [2026-12-07_1951.md](2026-12-07_1951.md) | OpenAI Commits to Interoperable Context Standards for AI Agents |
 | 19:31 | 4 | [2026-12-07_1931.md](2026-12-07_1931.md) | Nvidia, Microsoft, and OpenAI team up to connect AI agents |
 | 19:09 | 13 | [2026-12-07_1909.md](2026-12-07_1909.md) | Tool can detect AI-hallucinated legal citations |
 | 18:39 | 5 | [2026-12-07_1839.md](2026-12-07_1839.md) | Is this what life in wartime looks like? \| Brief letters |
