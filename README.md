@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **5** digests · **9** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **6** digests · **10** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:35 | 1 | [2026-12-07_0335.md](2026-12-07_0335.md) | Politischer Diskurs: KI setzt Politik unter Druck |
 | 02:53 | 1 | [2026-12-07_0253.md](2026-12-07_0253.md) | NSA weighing restrictions on AI-powered cryptography work |
 | 02:27 | 2 | [2026-12-07_0227.md](2026-12-07_0227.md) | Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch |
 | 01:29 | 3 | [2026-12-07_0129.md](2026-12-07_0129.md) | Кремний, молибден и нитрид алюминия: в России создали резонатор для повышения скорости пе… |
