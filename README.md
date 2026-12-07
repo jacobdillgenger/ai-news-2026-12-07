@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **163** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **172** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:13 | 9 | [2026-12-07_1713.md](2026-12-07_1713.md) | Anthropic CEO Amodei says an investor used "mafia-style threats" to fight state safety ru… |
 | 16:48 | 7 | [2026-12-07_1648.md](2026-12-07_1648.md) | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT… |
 | 16:28 | 1 | [2026-12-07_1628.md](2026-12-07_1628.md) | ИИ-агенты разогнали рынок SSD: Micron наращивает выручку вдвое быстрее Samsung |
 | 16:12 | 4 | [2026-12-07_1612.md](2026-12-07_1612.md) | Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet |
