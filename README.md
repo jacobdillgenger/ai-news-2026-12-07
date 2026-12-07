@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **49** digests · **242** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **50** digests · **245** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:24 | 3 | [2026-12-07_2224.md](2026-12-07_2224.md) | Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up |
 | 21:54 | 4 | [2026-12-07_2154.md](2026-12-07_2154.md) | Suno Plans Human-Authored Badges and Private Song Liner Notes |
 | 21:34 | 6 | [2026-12-07_2134.md](2026-12-07_2134.md) | Color Raises $12.5M in Total Funding and Opens AI Assistant to All |
 | 21:10 | 2 | [2026-12-07_2110.md](2026-12-07_2110.md) | OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private |
