@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **245** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **248** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:42 | 3 | [2026-12-07_2242.md](2026-12-07_2242.md) | AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio |
 | 22:24 | 3 | [2026-12-07_2224.md](2026-12-07_2224.md) | Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up |
 | 21:54 | 4 | [2026-12-07_2154.md](2026-12-07_2154.md) | Suno Plans Human-Authored Badges and Private Song Liner Notes |
 | 21:34 | 6 | [2026-12-07_2134.md](2026-12-07_2134.md) | Color Raises $12.5M in Total Funding and Opens AI Assistant to All |
