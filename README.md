@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **46** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:21 | 7 | [2026-12-07_1021.md](2026-12-07_1021.md) | US-Geheimdienst will KI-Forschung an Verschlüsselungstechnik einschränken |
 | 10:00 | 3 | [2026-12-07_1000.md](2026-12-07_1000.md) | HCLTech Explores $500 Million AI and Deeptech Investment Fund: Report |
 | 09:33 | 3 | [2026-12-07_0933.md](2026-12-07_0933.md) | Clarivate Brings Patent, Trademark and IP Litigation Data to Harvey |
 | 09:11 | 3 | [2026-12-07_0911.md](2026-12-07_0911.md) | Dänisches Startup: Technikchef lässt Claude den kompletten Firmencode kopieren |
