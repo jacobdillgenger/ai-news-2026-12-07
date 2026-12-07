@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **32** digests · **151** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **33** digests · **155** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:12 | 4 | [2026-12-07_1612.md](2026-12-07_1612.md) | Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet |
 | 15:44 | 10 | [2026-12-07_1544.md](2026-12-07_1544.md) | Dashlane Launches AI Advisor With Browser-Based Shadow AI Oversight |
 | 15:15 | 13 | [2026-12-07_1515.md](2026-12-07_1515.md) | AI video startup Higgsfield nears a $15bn valuation, Bloomberg reports |
 | 14:59 | 5 | [2026-12-07_1459.md](2026-12-07_1459.md) | Human babies are better than AI at learning language |
