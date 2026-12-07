@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **156** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **163** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:48 | 7 | [2026-12-07_1648.md](2026-12-07_1648.md) | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT… |
 | 16:28 | 1 | [2026-12-07_1628.md](2026-12-07_1628.md) | ИИ-агенты разогнали рынок SSD: Micron наращивает выручку вдвое быстрее Samsung |
 | 16:12 | 4 | [2026-12-07_1612.md](2026-12-07_1612.md) | Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet |
 | 15:44 | 10 | [2026-12-07_1544.md](2026-12-07_1544.md) | Dashlane Launches AI Advisor With Browser-Based Shadow AI Oversight |
