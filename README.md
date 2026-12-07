@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **52** digests · **256** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **53** digests · **258** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:28 | 2 | [2026-12-07_2328.md](2026-12-07_2328.md) | DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models |
 | 23:05 | 8 | [2026-12-07_2305.md](2026-12-07_2305.md) | Институт Клэя назвал заявление о доказательстве гипотезы Римана исторически значимым, но… |
 | 22:42 | 3 | [2026-12-07_2242.md](2026-12-07_2242.md) | AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio |
 | 22:24 | 3 | [2026-12-07_2224.md](2026-12-07_2224.md) | Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up |
