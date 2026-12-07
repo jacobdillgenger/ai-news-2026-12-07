@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **24** digests · **80** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **25** digests · **90** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:44 | 10 | [2026-12-07_1244.md](2026-12-07_1244.md) | Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January… |
 | 12:23 | 9 | [2026-12-07_1223.md](2026-12-07_1223.md) | Canonical: Vier Konten überschwemmen Snap Store mit über 800 Apps |
 | 12:01 | 6 | [2026-12-07_1201.md](2026-12-07_1201.md) | A TV channel where I’m the star? Great, as long as it’s not based on my actual life |
 | 11:34 | 6 | [2026-12-07_1134.md](2026-12-07_1134.md) | Alibaba Cloud will build a full-stack AI system for Emaar Properties |
