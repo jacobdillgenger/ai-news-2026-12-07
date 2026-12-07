@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **199** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **212** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:09 | 13 | [2026-12-07_1909.md](2026-12-07_1909.md) | Tool can detect AI-hallucinated legal citations |
 | 18:39 | 5 | [2026-12-07_1839.md](2026-12-07_1839.md) | Is this what life in wartime looks like? \| Brief letters |
 | 18:18 | 13 | [2026-12-07_1818.md](2026-12-07_1818.md) | Meta’s Muse AI agent launches across the EU, two weeks after the UK |
 | 17:52 | 5 | [2026-12-07_1752.md](2026-12-07_1752.md) | Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth |
