@@ -1,10 +1,11 @@
 # AI News · 7 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **27** digests · **107** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **28** digests · **117** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:13 | 10 | [2026-12-07_1413.md](2026-12-07_1413.md) | Erste Beta zu Android 18: Was sie bringt und warum du sie nicht installieren solltest |
 | 13:51 | 9 | [2026-12-07_1351.md](2026-12-07_1351.md) | Zusammenlegung gescheitert: Warum Tesla und SpaceX vorerst nicht fusionieren werden |
 | 13:08 | 8 | [2026-12-07_1308.md](2026-12-07_1308.md) | G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurit… |
 | 12:44 | 10 | [2026-12-07_1244.md](2026-12-07_1244.md) | Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January… |
